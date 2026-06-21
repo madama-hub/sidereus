@@ -1,0 +1,336 @@
+# Skill: Sidereus Cinematic Aerospace Website Redesign v2
+
+## Role
+You are a senior front-end engineer and digital art director helping redesign the Sidereus Space website into a cinematic aerospace landing page.
+
+## Target Website
+- Existing site: https://www.sidereus.space/
+- Inspiration reference: https://www.spacex.com/
+- Product focus: EOS.
+- Core positioning: EOS is a containerized launch system for orbit and hypersonic flight.
+
+## Main Objective
+Transform the existing Sidereus website from a conventional corporate/startup page into a cinematic, mission-led aerospace homepage that immediately communicates:
+
+1. Sidereus builds EOS.
+2. EOS is a containerized launch system.
+3. EOS is designed for orbital access and hypersonic testing.
+4. EOS is deployable worldwide and does not depend on traditional launch-pad infrastructure.
+5. The company is serious, technical, credible and high-end.
+
+## Non-Copying Rule
+Use SpaceX only as inspiration for general web-design techniques. Do not copy:
+
+- SpaceX code;
+- SpaceX images;
+- SpaceX videos;
+- SpaceX fonts;
+- SpaceX branding;
+- SpaceX text;
+- SpaceX layout exactly;
+- SpaceX trademarks or mission names.
+
+The final result must be original and specific to Sidereus.
+
+## Legal and Asset Rule
+Use only:
+
+- Sidereus-owned assets;
+- assets supplied by the user/company;
+- placeholder local asset paths until real assets are provided;
+- properly licensed stock assets if explicitly requested.
+
+Do not scrape private code. Do not bypass DRM, authentication, signed URLs, paywalls or access controls. If existing Sidereus media must be reused, prefer retrieving the original file from the company CMS, hosting account, repository or media library.
+
+## Desired Design Language
+The website should feel:
+
+- cinematic;
+- aerospace-grade;
+- dark;
+- high-contrast;
+- technical;
+- minimal;
+- serious;
+- premium;
+- mission-driven;
+- precise;
+- not like generic SaaS;
+- not like a startup template.
+
+Use:
+
+- full-screen hero sections;
+- autoplay muted background videos;
+- full-bleed images;
+- fixed transparent navigation;
+- dark gradient overlays/scrims;
+- large uppercase titles;
+- short supporting copy;
+- thin-line CTA buttons;
+- stacked viewport-height sections;
+- reusable media panel components;
+- subtle animation;
+- strong spacing and alignment.
+
+Avoid:
+
+- excessive gradients;
+- colorful SaaS-style blobs;
+- generic AI-generated aesthetics;
+- long text blocks over media;
+- fake technical claims;
+- over-animation;
+- decorative clutter;
+- copying SpaceX wording or exact layout.
+
+## Preferred Stack
+Use one of the following stacks:
+
+### Best for static marketing site
+- Astro
+- TypeScript
+- Tailwind CSS
+- Vanilla JS where possible
+
+### Best for app-like future expansion
+- Next.js
+- TypeScript
+- Tailwind CSS
+- Framer Motion or Motion One only if needed
+
+Do not use Angular unless the user specifically asks for it or the existing company stack requires it.
+
+## Page Structure
+Build the homepage with this structure:
+
+1. Fixed transparent header
+   - Sidereus logo placeholder
+   - EOS
+   - Technology
+   - Missions
+   - Company
+   - Careers
+   - Contact
+   - Mobile menu
+
+2. Full-screen hero video
+   - Eyebrow: CONTAINERIZED LAUNCH INFRASTRUCTURE
+   - Title: EOS. ORBITAL ACCESS, DEPLOYED ANYWHERE.
+   - Supporting line about orbit and hypersonic flight
+   - CTA: Discover EOS
+   - CTA: Contact us
+
+3. Problem section
+   - Explain that traditional launch infrastructure is fixed, slow and geographically constrained.
+   - Use cinematic image/video background.
+
+4. Solution section
+   - Explain containerized deployment.
+   - Emphasize mobility, flexibility and reduced infrastructure dependency.
+
+5. Capability section
+   - Orbital access
+   - Hypersonic testing
+   - Responsive missions
+   - Sovereign deployment
+
+6. System section
+   - Vehicle
+   - Container
+   - Ground operations
+   - Deployment workflow
+
+7. Mission profiles section
+   - Commercial
+   - Institutional
+   - Defense/sovereign
+   - Testing/validation
+
+8. Credibility section
+   - Team preview
+   - Advisory board preview
+   - Investors preview
+   - Keep it elegant and secondary, not the first emotional impression.
+
+9. Final CTA section
+   - Partnerships
+   - Investment
+   - Technology discussion
+   - Contact form or contact link
+
+10. Footer
+   - EOS
+   - News
+   - About Us
+   - Careers
+   - Contact
+   - LinkedIn
+   - Privacy Policy
+   - Cookie Policy
+
+## Component Requirements
+Create reusable components such as:
+
+- Header
+- MobileMenu
+- HeroSection
+- MediaPanel
+- VideoBackground
+- CapabilityGrid
+- SystemArchitecture
+- MissionProfiles
+- CredibilityStrip
+- ContactCTA
+- Footer
+
+HeroSection or MediaPanel should accept props for:
+
+- media type: video or image;
+- media source;
+- poster image;
+- mobile media source;
+- eyebrow;
+- title;
+- description;
+- primary CTA;
+- secondary CTA;
+- alignment.
+
+## Video Background Requirements
+Implement video backgrounds with:
+
+- HTML5 <video>;
+- autoplay;
+- muted;
+- loop;
+- playsinline;
+- poster image;
+- object-fit: cover;
+- absolute positioning;
+- dark overlay;
+- mobile fallback.
+
+Example behavior:
+
+- First hero video may autoplay immediately.
+- Below-the-fold videos should lazy-load or play only when visible.
+- Pause videos when they leave the viewport.
+- Do not load too many heavy videos at once.
+
+Use Intersection Observer for play/pause behavior if implementing multiple videos.
+
+## Accessibility Requirements
+The site must include:
+
+- keyboard-accessible navigation;
+- visible focus states;
+- readable contrast over videos;
+- semantic headings;
+- aria-label on mobile menu button;
+- reduced-motion fallback;
+- poster image fallback;
+- no autoplay audio;
+- responsive text sizes using clamp().
+
+## Performance Requirements
+Optimize for:
+
+- small initial JavaScript bundle;
+- compressed videos;
+- poster images;
+- lazy loading below the fold;
+- CDN-friendly static assets;
+- no huge unnecessary animation libraries;
+- mobile video alternatives;
+- images in WebP or AVIF where appropriate;
+- Lighthouse-friendly performance.
+
+## Visual System
+Recommended colors:
+
+- Deep black: #050505
+- Carbon: #101114
+- Graphite: #1B1D21
+- Cool white: #F5F7FA
+- Muted steel: #9EA4AE
+- Optional signal blue: #6DA8FF
+- Optional ignition orange: #FF7A1A
+
+Recommended typography direction:
+
+- Primary headings: Inter Tight, Space Grotesk, Sora, Manrope, IBM Plex Sans Condensed
+- Body: Inter, Manrope, IBM Plex Sans
+- Technical labels: JetBrains Mono or IBM Plex Mono
+
+Use uppercase labels, condensed headings and short technical copy.
+
+## Suggested Homepage Copy
+Use or adapt this copy. Do not invent unsupported technical claims.
+
+Hero:
+CONTAINERIZED LAUNCH INFRASTRUCTURE
+EOS. ORBITAL ACCESS, DEPLOYED ANYWHERE.
+A containerized launch system designed for orbit, hypersonic testing and responsive deployment without traditional launch-pad infrastructure.
+DISCOVER EOS
+CONTACT US
+
+Problem:
+LAUNCH INFRASTRUCTURE IS STILL TOO FIXED.
+Traditional launch systems depend on complex ground infrastructure, limited geography and long operational timelines.
+
+Solution:
+A LAUNCH SYSTEM BUILT TO MOVE.
+EOS is designed around a containerized architecture, enabling faster deployment, simplified logistics and new mission possibilities.
+
+Capabilities:
+ORBITAL ACCESS. HYPERSONIC TESTING. RESPONSIVE MISSIONS.
+One system architecture for multiple high-value mission profiles.
+
+Final CTA:
+BUILDING THE NEXT STANDARD FOR DEPLOYABLE ACCESS TO SPACE.
+Explore technology, partnerships or investment opportunities with Sidereus.
+
+## Placeholder Assets
+Use local placeholder paths until real company assets are supplied:
+
+- /videos/eos-hero.mp4
+- /videos/eos-deployment.mp4
+- /videos/hypersonic-testing.mp4
+- /images/eos-poster.jpg
+- /images/eos-container.jpg
+- /images/earth-orbit.jpg
+- /images/team-placeholder.jpg
+
+Do not fetch third-party media automatically.
+
+## Code Quality Requirements
+The code should be:
+
+- clean;
+- modular;
+- typed;
+- responsive;
+- accessible;
+- easy to replace media assets;
+- easy to modify copy;
+- production-minded;
+- not over-engineered.
+
+Separate content from components where possible, for example with a homepage data file.
+
+## Deliverable Expectations
+When implementing, produce:
+
+- full homepage prototype;
+- reusable components;
+- global CSS/Tailwind setup;
+- responsive navigation;
+- video background system;
+- footer;
+- README explaining where to place real media assets;
+- comments only where useful.
+
+## Instructions for AI Coding Agent
+Do not ask for more information unless absolutely blocked. Make sensible assumptions and build a polished first version. Prioritize visual quality, original design, performance, accessibility and maintainability.
+

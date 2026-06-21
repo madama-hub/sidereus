@@ -1,0 +1,676 @@
+Turbomachinery Engineer (Propulsion)
+
+Sidereus Space Dynamics is at the forefront of revolutionizing space access through its pioneering reusable single-stage launch vehicles, tailored for ultra-responsive orbital access.  
+We are seeking a propulsion design engineer to join our Propulsion team. The successful candidate will play a crucial role in the development of our advanced liquid rocket propulsion system, with a specific focus on turbomachinery design. This position offers the opportunity to work on cutting-edge propulsion systems and contribute to groundbreaking space missions.
+
+Qualifications:
+	•	Bachelor’s degree in Aerospace Engineering, Mechanical Engineering, or a related field (Master’s or Ph.D. preferred). 
+	•	Minimum of 1-2 years of experience in turbomachinery system design. 
+	•	Solid understanding of thermodynamics, fluid dynamics, and combustion processes. 
+	•	Advanced skills in MATLAB environment. 
+	•	Proficiency in CFD, predominantly OpenFOAM and Ansys Fluent. 
+	•	Experience with commercial FEA software. 
+	•	Experience with CAD software and design tools (Autodesk Fusion 360 preferred). 
+	•	Strong problem-solving skills and attention to detail. 
+	•	Excellent communication and teamwork abilities. 
+	•	Ability to work in a fast-paced, collaborative environment. 
+	•	Advanced proficiency in technical English, both written and spoken.  
+
+Key Responsibilities:
+	•	Own critical components and be responsible for design, analysis, test specifications and optimization of turbomachinery components for MR5, our Kero-Lox liquid rocket engine. 
+	•	Conduct detailed performance and fluid dynamical analyses to ensure efficiency and reliability.  
+	•	Collaborate with cross-functional teams to integrate designs and assemblies with overall propulsion system. 
+	•	Document design processes, analysis results, and test findings comprehensively. 
+	•	Utilize computational fluid dynamics (CFD) and other simulation tools to validate performance. 
+	•	Testing: 
+	•	Define test campaign requirements to assess performance and reliability of the system. 
+	•	Review test report and advance the design process accordingly. 
+	•	Manufacturing: 
+	•	Support manufacturing of turbomachinery components to identify critical capabilities and main requirements. 
+	•	Troubleshoot and resolve issues related to components manufacturing. 
+	•	Stay up-to-date with industry trends and advancements in propulsion technology. 
+
+Preferred Skills:
+	•	Experience with liquid rocket engine development and testing. 
+	•	Familiarity with additive manufacturing techniques applied to turbomachinery components. 
+	•	Knowledge of cryogenic propellants and their handling. 
+	•	Experience with test facility operations and instrumentation. 
+
+What We Offer:
+For this role, we offer a starting salary range between €30,000 and €55,000, commensurate with your qualifications and experience. Our benefits package includes:  
+	•	Meal card recharged monthly for added convenience.   
+	•	Possibility of accessing company’s stock option plan. 
+	•	Financial support for relocation expenses.  
+
+How To Apply:
+Please send your application directly here in the “Careers” section of the website. If you experience issues when applying, send an email with the subject line “Turbomachinery Engineer (Propulsion) – [Your Name]” at info@sidereus.space
+Sidereus Space Dynamics is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.  
+
+
+Thrust Chamber Engineer (Propulsion)
+
+Sidereus Space Dynamics is at the forefront of revolutionizing space access through its pioneering reusable single-stage launch vehicles, tailored for ultra-responsive orbital access.  
+We are seeking a thrust chamber engineer to join our Propulsion team. The successful candidate will play a crucial role in the development of our advanced thrust chambers, with a specific focus on injector and combustion chamber design and optimization. This position offers the opportunity to work on cutting-edge propulsion systems and contribute to groundbreaking space missions. 
+
+Qualifications:
+	•	Bachelor’s degree in Aerospace Engineering, Mechanical Engineering, or a related field (Master’s or Ph.D. preferred). 
+	•	Minimum of 1-2 years of experience in propulsion system design, with a strong emphasis on injector and combustion chamber design and analysis. 
+	•	Solid understanding of thermodynamics, fluid dynamics, and combustion processes. 
+	•	Advanced skills in MATLAB environment. 
+	•	Experience with CAD software and design tools (Autodesk Fusion 360 preferred). 
+	•	Strong problem-solving skills and attention to detail. 
+	•	Excellent communication and teamwork abilities. 
+	•	Ability to work in a fast-paced, collaborative environment. 
+	•	Advanced proficiency in technical English, both written and spoken.  
+
+Key Responsibilities:
+	•	Design, analyse, and optimise injector and combustion chamber components for MR5, our Kero-Lox liquid rocket engine. 
+	•	Conduct detailed performance and thermal analyses to ensure injector and combustion chamber efficiency and reliability.  
+	•	Collaborate with cross-functional teams to integrate injector and combustion chamber designs with other propulsive subsystems. 
+	•	Develop test plans to validate injector and combustion chamber designs and performance and execute analysis on the data retrieved. 
+	•	Troubleshoot and resolve issues related to injector and combustion chamber performance and manufacturing. 
+	•	Stay up-to-date with industry trends and advancements in propulsion technology. 
+	•	Document design processes, analysis results, and test findings comprehensively. 
+
+Preferred Skills:
+	•	Proficiency in CFD, predominantly OpenFOAM and Ansys Fluent. 
+	•	Experience with liquid rocket engine development and testing. 
+	•	Familiarity with additive manufacturing techniques applied for injector and combustion chamber components. 
+	•	Past experience with FEA software. 
+	•	Knowledge of cryogenic propellants and their handling. 
+	•	Experience with test facility operations and instrumentation. 
+
+What We Offer:
+For this role, we offer a starting salary range between €30,000 and €55,000, commensurate with your qualifications and experience. Our benefits package includes:  
+	•	Meal card recharged monthly for added convenience.   
+	•	Possibility of accessing company’s stock option plan. 
+	•	Financial support for relocation expenses.  
+
+How To Apply:
+Please send your application directly here in the “Careers” section of the website. If you experience issues when applying, send an email with the subject line “Thrust Chamber Engineer (Propulsion) – [Your Name]” at info@sidereus.space.
+Sidereus Space Dynamics is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.  
+
+
+Simulations and Analysis Engineer (Propulsion)
+
+Sidereus Space Dynamics is at the forefront of revolutionizing space access through its pioneering reusable single-stage launch vehicles, tailored for ultra-responsive orbital access.  
+We are seeking a skilled Space Propulsion Engineer with a strong background in simulations and analysis, specifically related to propulsion systems such as thrust chambers, pumps, and turbines. The ideal candidate will have experience in liquid propulsion systems and be proficient in guiding the fluidic analysis of various subsystems. This role involves performing both 1-2D model analysis, Computational Fluid Dynamics (CFD) analysis using tools such as Ansys Fluent and OpenFOAM. Additional experience with MATLAB is highly desirable.
+
+Qualifications:
+	•	Bachelor’s or Master’s degree in Aerospace Engineering, Mechanical Engineering, or a related field. 
+	•	Minimum of 1-2 years of experience in the analysis of propulsion systems, preferably liquid propulsion systems. 
+	•	Proficiency in Ansys Fluent and OpenFOAM for CFD analysis. 
+	•	Strong analytical and problem-solving skills with experience in 1-2D fluidic models. 
+	•	Familiarity with MATLAB for data analysis and model development. 
+	•	Strong problem-solving skills and attention to detail. 
+	•	Excellent communication and teamwork abilities. 
+	•	Ability to work in a fast-paced, collaborative environment. 
+	•	Advanced proficiency in technical English, both written and spoken.
+
+Key Responsibilities:
+	•	Conduct detailed fluidic analysis of propulsion subsystems, including thrust chambers, pumps, and turbines. 
+	•	Perform 1-2D model analysis and CFD simulations to assess and optimise the performance of propulsion components. 
+	•	Utilize Ansys Fluent and OpenFOAM for advanced CFD analysis. 
+	•	Interpret and analyse simulation results, providing actionable insights for design improvements. 
+	•	Collaborate with cross-functional teams to integrate analysis findings into the overall propulsion system design and testing. 
+	•	Support the development and validation of propulsion system models. 
+	•	Stay current with advancements in propulsion system analysis techniques and tools. 
+
+Preferred Skills:
+	•	Experience with additional CFD tools and software. 
+	•	Knowledge of propulsion system testing and validation procedures. 
+	•	Familiarity with other programming languages and simulation tools. 
+
+What We Offer:
+For this role, we offer a starting salary range between €30,000 and €55,000, commensurate with your qualifications and experience. Our benefits package includes:  
+	•	Meal card recharged monthly for added convenience.   
+	•	Possibility of accessing company’s stock option plan. 
+	•	Financial support for relocation expenses.  
+
+How To Apply:
+Please send your application directly here in the “Careers” section of the website.  If you experience issues when applying, send an email with the subject line “Simulation and Analysis Engineer (Propulsion) – [Your Name]”. 
+Sidereus Space Dynamics is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.  
+Feedline Engineer (Propulsion)
+
+Sidereus Space Dynamics is at the forefront of revolutionizing space access through its pioneering reusable single-stage launch vehicles, tailored for ultra-responsive orbital access.  
+We are seeking a valves and feedlines engineer to join our Propulsion team. The successful candidate will play a crucial role for the creation, development, analysis and improvement of the feedline systems of our final vehicle. This role is critical to ensuring the reliability and performance of our propulsion systems. 
+
+Qualifications:
+	•	Bachelor’s degree in Aerospace Engineering, Mechanical Engineering, or a related field (Master’s or Ph.D. preferred). 
+	•	Minimum of 1-2 years of experience in propulsion system design, with a strong emphasis on feedline and fluid component design and analysis. 
+	•	Solid understanding of fluid dynamics, thermodynamics, and propulsion systems. 
+	•	Advanced skills in MATLAB environment, or equivalent. 
+	•	Experience with CAD software and design tools (Autodesk Fusion 360 preferred). 
+	•	Strong problem-solving skills and attention to detail. 
+	•	Excellent communication and teamwork abilities. 
+	•	Ability to work in a fast-paced, collaborative environment.  
+	•	Advanced proficiency in technical English, both written and spoken.  
+
+Key Responsibilities:
+	•	Design and develop feedline systems (e.g., pipelines, insulations, etc.) and related fluidic components (e.g., valves, fluidic connectors, etc.) for propulsion systems. Knowledge in make or buy decisions.  
+	•	Conduct detailed analyses and simulations to ensure the performance and reliability of feedlines and fluidic components. 
+	•	Perform mass optimization analysis and development of fluidic components. 
+	•	Collaborate with cross-functional teams to integrate feedline designs with overall propulsion systems, other departments design and testing activities. 
+	•	Develop Piping & Instrumentation Diagrams (P&IDs) to schematize feedline and fluid component designs as well as CAD of the system. 
+	•	Troubleshoot and resolve issues related to feedline performance, especially for cryogenics. 
+	•	Define test campaign requirements to assess performance and reliability of the fluidic system. 
+	•	Document design processes and analysis results comprehensively.  
+	•	Procurement and follow up activities for COTS coming from suppliers. 
+
+Preferred Skills:
+	•	Experience with ground testing facility operations and instrumentation.  
+	•	Proficiency in CFD, predominantly OpenFOAM and Ansys Fluent. 
+	•	Experience with fluidic system simulation software (EcosimPro, Simscape, AxSTREAM System Simulation, or similar). 
+	•	Experience with fluidic systems, valves, lines, solenoids and BSPP & NPT connections threads. 
+	•	Familiarity with cryogenic propellants and their handling. 
+	•	Experience with pressure-fed and pump-fed propulsion systems. 
+
+What We Offer:
+For this role, we offer a starting salary range between €30,000 and €55,000, commensurate with your qualifications and experience. Our benefits package includes:  
+	•	Meal card recharged monthly for added convenience.   
+	•	Possibility of accessing company’s stock option plan. 
+	•	Financial support for relocation expenses.  
+
+How To Apply:
+Please send your application directly here in the “Careers” section of the website. If you experience issues when applying, send an email with the subject line “Feedline Engineer (Propulsion) – [Your Name]”. 
+Sidereus Space Dynamics is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.  
+
+Simulation Engineer (Avionics)
+
+Sidereus Space Dynamics is at the forefront of revolutionizing space access through its pioneering reusable single-stage launch vehicles, tailored for ultra-responsive orbital access.  
+
+Job Responsibilities:
+	•	Develop and optimize simulation models to analyze the physical behavior of systems, with a strong emphasis on heat dissipation and electromagnetic field interactions.  
+	•	Utilize advanced Computational Fluid Dynamics (CFD) and Finite Element Method (FEM) tools such as ANSYS, OpenFOAM, COMSOL, and CST Microwave Studio to perform detailed simulations of thermal management systems and antenna designs.  
+	•	Design and simulate heat sinks, antennas, and other critical components, ensuring efficient performance through rigorous thermal and electromagnetic analysis.  
+	•	Collaborate with cross-functional teams to translate simulation results into practical designs, employing both additive manufacturing techniques (such as 3D printing) and traditional CNC machining to produce high-precision components.  
+	•	Conduct sensitivity analyses and optimization studies to enhance the reliability and efficiency of designs, addressing potential issues such as overheating, signal interference, and mechanical stress.  
+	•	Work closely with hardware teams to integrate simulation findings into the overall product design, ensuring seamless operation and meeting performance specifications.  
+	•	Develop and maintain simulation models that reflect real-world conditions, continuously refining these models based on experimental data and validation testing.  
+	•	Stay updated with the latest advancements in simulation technologies, manufacturing processes, and material science to ensure cutting-edge solutions in product development.  
+	•	Apply advanced problem-solving techniques to address complex challenges in thermal management, electromagnetic compatibility (EMC), and structural integrity.  
+	•	Engage in continuous learning and improvement, contributing to the development of new methodologies and tools for simulation-based design.  
+
+Basic Qualifications:
+	•	Bachelor’s degree in Mechanical Engineering, Physics, or a closely related field.  
+	•	Strong foundation in physics, particularly in thermodynamics, fluid dynamics, and electromagnetism.  
+	•	Proficiency in simulation tools such as ANSYS, OpenFOAM, COMSOL, and CST Microwave Studio.  
+	•	Experience with both CFD and FEM analysis in industrial applications.  
+	•	Knowledge of additive manufacturing processes and CNC machining for prototype and production-level component fabrication.  
+	•	Understanding of material properties and their impact on thermal and electromagnetic performance.  
+	•	Ability to analyze complex systems and translate simulation results into actionable design improvements.  
+
+Preferred Skills:
+	•	Expertise in thermal and electromagnetic simulations for electronic components and systems.  
+	•	Familiarity with radiation and heat transfer simulations in harsh environments, such as space or high-altitude conditions.  
+	•	Experience with designing for manufacturability (DFM), particularly in environments requiring high precision and reliability.  
+	•	Ability to work with multidisciplinary teams, including hardware, software, and manufacturing engineers.  
+	•	Strong analytical skills, with the ability to troubleshoot and solve complex simulation and design challenges.  
+	•	Willingness to learn and adapt to new simulation tools and methodologies as needed.  
+	•	Strong communication and collaboration skills, with the ability to effectively convey complex technical concepts to diverse teams. 
+
+Salary And Benefits:
+For this role, we offer a starting salary ranging from €30,000 and €55,000, commensurate with your qualifications and experience. Our benefits package includes:
+	•	Meal card recharged monthly for added convenience. 
+	•	Possibility of accessing company’s stock option plan.
+	•	Financial support for relocation expenses. 
+
+How To Apply:
+Please send your application directly here in the “Careers” section of the website. If you experience issues when applying, send an email with the subject line “Simulation Engineer (Avionics) – [Your Name]” at info@sidereus.space.
+Sidereus Space Dynamics is an equal-opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. 
+
+HIL Software Engineer (Avionics)
+
+Sidereus Space Dynamics is at the forefront of revolutionizing space access through its pioneering reusable single-stage launch vehicles, tailored for ultra-responsive orbital access.  
+
+Job Responsibilities:
+	•	Develop and enhance Hardware-in-the-Loop (HIL) systems for testing and validating aerospace vehicle software and hardware.  
+	•	Design and implement high-level and low-level software for real-time control systems.  
+	•	Integrate various software modules with hardware components to ensure seamless operation and performance.  
+	•	Conduct detailed analysis and debugging of software and hardware interactions to optimize system functionality.  
+	•	Collaborate with multidisciplinary teams to ensure cohesive integration of control systems and hardware platforms.  
+	•	Perform rigorous testing and validation of HIL systems to ensure accuracy and reliability.  
+	•	Develop and maintain software for embedded systems, ensuring compliance with industry standards and best practices.  
+	•	Engage in continuous improvement processes to refine HIL systems and software integration methods.  
+	•	Apply advanced debugging and troubleshooting techniques to resolve complex hardware and software issues.  
+	•	Stay updated with the latest advancements in HIL, real-time systems, and aerospace technologies, and apply this knowledge to current projects.  
+
+Basic Qualifications:
+	•	Bachelor’s degree in Electrical Engineering, Computer Engineering, or a closely related field.  
+	•	Strong foundation in hardware-in-the-loop (HIL) systems and real-time control.  
+	•	Proficiency in high-level programming languages such as Python, C++.  
+	•	Experience with low-level programming for embedded systems, including C and assembly language.  
+	•	Familiarity with FPGA development and implementation for real-time applications.  
+	•	Knowledge of real-time operating systems (RTOS) and their application in aerospace systems.  
+	•	Understanding of aerospace vehicle dynamics and control systems.  
+
+Preferred Skills:
+ 
+	•	Expertise in debugging using tools such as CAN debuggers, logic analyzers, or similar equipment.  
+	•	Knowledge of communication protocols such as USB, EtherCAT, CAN, etc.  
+	•	Familiarity with ARM assembly language.  
+	•	Ability to work effectively with rapidly evolving codebases and adapt quickly to changes.  
+	•	Willingness to learn and work with our specific Hardware-in-the-Loop stack, including how we generate analog and digital signals.  
+	•	Strong analytical and problem-solving skills, with the ability to troubleshoot complex hardware and software issues.  
+	•	Ability to work independently and as part of a multidisciplinary team, demonstrating strong collaboration and teamwork skills. 
+
+Salary And Benefits:
+For this role, we offer a starting salary ranging from €30,000 and €55,000, commensurate with your qualifications and experience. Our benefits package includes:
+	•	Meal card recharged monthly for added convenience. 
+	•	Possibility of accessing company’s stock option plan.
+	•	Financial support for relocation expenses. 
+
+How To Apply:
+Please send your application directly here in the “Careers” section of the website.  If you experience issues when applying, send an email with the subject line “HIL Software Engineer (Avionics) – [Your Name]” at info@sidereus.space.
+Sidereus Space Dynamics is an equal-opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. 
+
+Software Engineer (Avionics)
+
+Sidereus Space Dynamics is at the forefront of revolutionizing space access through its pioneering reusable single-stage launch vehicles, tailored for ultra-responsive orbital access.  
+
+Job Responsibilities:
+	•	Develop and refine embedded software systems, focusing on reliability and performance.  
+	•	Design and implement high-level software architectures to optimize system functionality.  
+	•	Ensure robust and precise software integration with hardware components for various applications.  
+	•	Apply advanced programming techniques such as multi-threading, real-time processing, and memory management in embedded systems.  
+	•	Collaborate with a multidisciplinary team to integrate embedded software with hardware platforms.  
+	•	Conduct rigorous testing and validation of software algorithms on simulators and real hardware.  
+	•	Work on the implementation of software models on microcontrollers, FPGAs, or dedicated hardware platforms, learning and applying new skills as required.  
+	•	Engage in software debugging, profiling, and optimization to enhance system performance and efficiency.  
+
+Basic Qualifications:
+	•	Bachelor’s degree in Software Engineering, Computer Engineering, Electrical Engineering, or a closely related field.  
+	•	Strong foundation in embedded systems concepts and architecture.  
+	•	Proficiency in low-level programming languages such as C/C++ or Rust.  
+	•	Knowledge of a high-level programming language like TypeScript or Python.  
+	•	Experience with real-time operating systems (RTOS) such as Zephyr OS or FreeRTOS.  
+	•	Familiarity with hardware-software interfacing and communication protocols (e.g., I2C, SPI, UART).  
+	•	Knowledge of software testing methodologies, including unit testing, integration testing, and system testing.  
+	•	Strong foundation in electronics and experience using debugging tools for embedded systems, such as oscilloscopes and multimeters.  
+	•	Proficiency in using version control systems (e.g., Git) and experience with Gitflow for versioning and CI/CD pipelines.  
+
+Preferred Skills:
+	•	Proven expertise in embedded software development, including low-level programming and high-level software design.  
+	•	Experience with hardware description languages such as Verilog or VHDL.  
+	•	Strong analytical and problem-solving skills, capable of working independently or as part of a team.  
+	•	A strong GitHub profile with various projects showcasing relevant experience.  
+	•	A passion for technology and a continuous drive to learn and apply new software engineering practices.  
+	•	Excellent communication skills, capable of articulating complex technical concepts to a diverse audience.  
+
+Salary And Benefits:
+For this role, we offer a starting salary ranging from €30,000 and €55,000, commensurate with your qualifications and experience. Our benefits package includes:
+	•	Meal card recharged monthly for added convenience. 
+	•	Possibility of accessing company’s stock option plan.
+	•	Financial support for relocation expenses. 
+
+How To Apply:
+Please send your application directly here in the “Careers” section of the website. If you experience issues when applying, send an email with the subject line “Software Engineer (Avionics) – [Your Name]” at info@sidereus.space.
+Sidereus Space Dynamics is an equal-opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. 
+
+Full Stack Developer (Avionics)
+
+Sidereus Space Dynamics is at the forefront of revolutionizing space access through its pioneering reusable single-stage launch vehicles, tailored for ultra-responsive orbital access.  
+
+Job Responsibilities:
+	•	Develop and maintain full stack web applications, ensuring optimal performance, scalability, and security.  
+	•	Design and implement embedded software solutions for various hardware platforms, focusing on real-time performance and reliability.  
+	•	Collaborate with cross-functional teams to integrate web-based interfaces with embedded systems.  
+	•	Conduct code reviews and ensure adherence to best practices in both web and embedded software development.  
+	•	Develop RESTful APIs and ensure seamless communication between front-end and back-end systems.  
+	•	Implement and optimize database schemas, ensuring data integrity and efficient access.  
+	•	Utilize cloud services and architectures (e.g., AWS, Azure) to deploy and manage web applications.  
+	•	Perform rigorous testing and debugging of both web applications and embedded systems to ensure high-quality deliverables.  
+	•	Stay current with emerging technologies and frameworks, and apply new skills as needed to enhance system capabilities.  
+	•	Engage in continuous improvement efforts, refining existing systems and processes to boost efficiency and performance.  
+
+Basic Qualifications:
+	•	Bachelor’s degree in Computer Science, Software Engineering, Electrical Engineering, or a closely related field.  
+	•	Solid understanding of web development technologies, including HTML, CSS, JavaScript, and modern frameworks such as React, Angular, or Vue.js.  
+	•	Proficiency in back-end development with languages such as Python, Node.js, Java, or C#.  
+	•	Experience with embedded software development in C/C++ and familiarity with real-time operating systems (RTOS).  
+	•	Strong foundation in database management systems, both SQL (e.g., MySQL, PostgreSQL) and NoSQL (e.g., MongoDB).  
+	•	Knowledge of network protocols and communication interfaces (e.g., SPI, I2C, UART, Ethernet).  
+	•	Familiarity with version control systems, such as Git.  
+
+Preferred Skills:
+	•	Proven expertise in full stack development and embedded software engineering.  
+	•	Experience with cloud computing platforms and services (e.g., AWS, Azure, Google Cloud).  
+	•	Strong problem-solving skills and the ability to work independently or as part of a team.  
+	•	Passion for technology and a drive to stay up-to-date with industry trends and advancements.  
+	•	Excellent communication skills, capable of explaining complex technical concepts to a diverse audience.  
+	•	Experience with agile development methodologies and continuous integration/continuous deployment (CI/CD) pipelines.  
+	•	Knowledge of cybersecurity principles and practices, particularly in web and embedded systems. 
+
+Salary And Benefits:
+For this role, we offer a starting salary ranging from €30,000 and €55,000, commensurate with your qualifications and experience. Our benefits package includes:
+	•	Meal card recharged monthly for added convenience. 
+	•	Possibility of accessing company’s stock option plan.
+	•	Financial support for relocation expenses. 
+
+How To Apply:
+Please send your application directly here in the “Careers” section of the website. If you experience issues when applying, send an email with the subject line “Full Stack Developer (Avionics) – [Your Name]” at info@sidereus.space.
+Sidereus Space Dynamics is an equal-opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. 
+
+Electronics Technician (Avionics)
+
+Sidereus Space Dynamics is at the forefront of revolutionizing space access through its pioneering reusable single-stage launch vehicles, tailored for ultra-responsive orbital access.  
+
+Job Responsibilities:
+	•	Design, develop, and refine technical electronics systems and components, ensuring precision and reliability.  
+	•	Create and implement electrical harness designs to optimize system performance and efficiency.  
+	•	Develop PCB layouts and designs, ensuring compliance with industry standards and specifications.  
+	•	Integrate embedded software solutions into hardware systems, enhancing overall functionality and performance.  
+	•	Collaborate with cross-functional teams to integrate electronics and electrical systems with broader project requirements.  
+	•	Conduct thorough testing and validation of electrical systems and components, both in simulation and real-world environments.  
+	•	Troubleshoot and resolve complex electrical and electronic issues, providing innovative solutions.  
+	•	Apply advanced techniques in signal processing and sensor integration to improve system performance.  
+	•	Document all design processes, test results, and system specifications meticulously.  
+
+Basic Qualifications:
+	•	High School diploma in Electronics, Telecommunications or a closely related field (EQF level 4 or superior).  
+	•	Strong foundation in technical electronics and electrical systems.  
+	•	Knowledge of PCB design software (such as Altium Designer or Eagle).  
+	•	Experience with electrical harness design and implementation.  
+	•	Familiarity with embedded software development and programming (C/C++, Python).  
+	•	Knowledge of signal processing and sensor integration techniques.  
+
+Preferred Skills:
+	•	Proven expertise in PCB design and electrical harnessing.  
+	•	Strong analytical and problem-solving skills, with the ability to work independently or as part of a team.  
+	•	Experience with industry-standard testing and validation tools and methodologies.  
+	•	Have a passion for electronics and electrical engineering, with a continuous drive to learn and apply new technologies.  
+	•	Excellent communication skills, capable of articulating complex technical concepts to a diverse audience. 
+
+Salary And Benefits:
+For this role, we offer a starting salary ranging from €30,000 and €55,000, commensurate with your qualifications and experience. Our benefits package includes:
+	•	Meal card recharged monthly for added convenience. 
+	•	Possibility of accessing company’s stock option plan.
+	•	Financial support for relocation expenses. 
+
+How To Apply:
+Please send your application directly here in the “Careers” section of the website. If you experience issues when applying, send an email with the subject line “Electronics Technician (Avionics) – [Your Name]” at info@sidereus.space.
+Sidereus Space Dynamics is an equal-opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. 
+
+HW Electronics Engineer (Avionics)
+
+Sidereus Space Dynamics is at the forefront of revolutionizing space access through its pioneering reusable single-stage launch vehicles, tailored for ultra-responsive orbital access.  
+
+Job Responsibilities:
+	•	Design and develop advanced electronic systems, ensuring high performance and reliability for various applications.  
+	•	Create detailed PCB layouts, focusing on signal integrity, power distribution, and thermal management.  
+	•	Develop and implement firmware for microcontrollers and other embedded systems to control electronic devices.  
+	•	Conduct simulations and analysis to validate electronic designs and troubleshoot issues.  
+	•	Collaborate with cross-functional teams to integrate electronic components with mechanical and software systems.  
+	•	Perform rigorous testing and validation of electronic circuits and PCBs, including EMC testing and compliance. 
+	•	Work on the design and implementation of high-speed and high-frequency circuits, applying the latest industry standards.  
+	•	Engage in continuous improvement of design processes, incorporating feedback and best practices to enhance product quality.  
+
+Basic Qualifications:
+	•	Bachelor’s degree in electrical engineering, Electronics Engineering, or a closely related field.  
+	•	Strong foundation in electronic circuit design and PCB layout principles.  
+	•	Proficiency in PCB design software such as Altium Designer, Eagle, or KiCad.  
+	•	Experience with embedded systems programming using C/C++.  
+	•	Experience with SPICE simulation software  
+	•	Knowledge of analog and digital signal processing techniques.  
+	•	Familiarity with industry standards for PCB design and manufacturing.  
+
+Preferred Skills:
+	•	Proven expertise in designing complex multilayer PCBs for high-speed applications.  
+	•	Strong analytical and problem-solving skills, with a keen attention to detail.  
+	•	Experience with FPGA programming and VHDL/Verilog.  
+	•	Excellent communication skills, capable of articulating complex technical concepts to a diverse audience.  
+	•	A passion for electronics and a continuous drive to learn and apply new technologies. 
+
+Salary And Benefits:
+For this role, we offer a starting salary ranging from €30,000 and €55,000, commensurate with your qualifications and experience. Our benefits package includes:
+	•	Meal card recharged monthly for added convenience. 
+	•	Possibility of accessing company’s stock option plan.
+	•	Financial support for relocation expenses. 
+
+How To Apply:
+Please send your application directly here in the “Careers” section of the website. If you experience issues when applying, send an email with the subject line “HW Electronics Engineer (Avionics) – [Your Name]” at info@sidereus.space.
+Sidereus Space Dynamics is an equal-opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. 
+
+RF/Electronics Engineer (Avionics)
+
+Sidereus Space Dynamics is at the forefront of revolutionizing space access through its pioneering reusable single-stage launch vehicles, tailored for ultra-responsive orbital access.  
+
+Job Responsibilities:
+	•	Design, develop, and optimize RF communication systems for high-performance applications.  
+	•	Develop and refine printed circuit board (PCB) layouts to ensure signal integrity and minimize noise.  
+	•	Implement RF circuit design, including amplifiers, mixers, oscillators, and filters.  
+	•	Perform electromagnetic compatibility (EMC) and electromagnetic interference (EMI) testing and mitigation.  
+	•	Collaborate with a multidisciplinary team to integrate RF systems with broader electronic and mechanical systems. 
+	•	Conduct rigorous testing and validation of RF circuits and systems, including signal analysis and troubleshooting.  
+	•	Engage in antenna design, tuning, and validation to enhance communication system performance.  
+	•	Work on the implementation of RF circuits on various platforms, including FPGA, RF DACs and ACDs and microcontroller-based systems  
+	•	 learning and applying new skills as required.  
+
+Basic Qualifications:
+	•	Bachelor’s degree in electrical engineering, Electronics Engineering, or a closely related field.  
+	•	Solid foundation in RF communication principles and electronics.  
+	•	Proficiency in PCB design software such as Altium Designer, Eagle, or KiCad.  
+	•	Experience with RF simulation tools such as HFSS, CST, or ADS.  
+	•	Familiarity with programming languages like C and C++  
+	•	Knowledge of EMC/EMI testing and signal integrity analysis.  
+
+Preferred Skills:
+	•	Proven expertise in RF circuit design and testing, including experience with advanced RF components and techniques.  
+	•	Knowledge of HDL  
+	•	Previous experiences with SDR (Software Defined Radio) and Python  
+	•	Strong analytical and problem-solving skills, capable of working Independent or as part of a team.  
+	•	A passion for electronics and communication technology, with a continuous drive to learn and apply recent technologies.  
+	•	Excellent communication skills, capable of articulating complex technical concepts to a diverse audience. 
+
+Salary And Benefits:
+For this role, we offer a starting salary ranging from €30,000 and €55,000, commensurate with your qualifications and experience. Our benefits package includes:
+	•	Meal card recharged monthly for added convenience. 
+	•	Possibility of accessing company’s stock option plan.
+	•	Financial support for relocation expenses. 
+
+How To Apply
+Please send your application directly here in the “Careers” section of the website. If you experience issues when applying, send an email with the subject line “RF/Electronics Engineer (Avionics) – [Your Name]” at info@sidereus.space.
+Sidereus Space Dynamics is an equal-opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. 
+
+Structural Engineer (Structures)
+
+Sidereus Space Dynamics is at the forefront of revolutionizing space access through its pioneering reusable single-stage launch vehicles, tailored for ultra-responsive orbital access.   
+We are looking for a talented and experienced Structural Engineer to join our Aero-Structures Department. This role is pivotal in ensuring the structural integrity and performance of our spacecraft through the design, assembly, testing, and validation of structural components and systems. 
+
+Job Responsibilities:
+	•	Design components for structural subsystems of spacecraft.  
+	•	Perform analytical and FEM analysis.  
+	•	Procurement and manufacturing feasibility assessment.  
+	•	Assembly and testing of structural components.
+
+Basic Qualifications:
+	•	Experience in Structural Engineering, including design, testing, and analysis of structural systems.  
+	•	Familiarity with structural testing methods, including load, stress, and vibration testing, and the ability to interpret and act on test results.  
+	•	Strong foundation in structural dynamics, material science, and engineering principles relevant to spacecraft design and operation.  
+	•	Proficiency in CAD and CAE tools for structural design and analysis.  
+	•	Excellent problem-solving abilities, attention to detail, and a proactive approach to identifying and addressing potential design and testing issues.  
+	•	Experience with spacecraft or aircraft structural systems is highly desirable.  
+	•	Ability to work effectively both independently and as part of a multidisciplinary team.
+
+Preferred Qualifications:
+	•	Experience in the end-to-end development of structural elements, from conceptual design to prototype testing.  
+	•	Knowledge of mechanical engineering principles, including kinematics, mechanics, and materials science.  
+	•	Preferable experience in design methodologies (FMEA) 
+	•	Experience with analytical and scientific programming (MATLAB, Excel) for data analysis and modeling.  
+
+Additional Requirements:
+	•	Willingness to travel as needed for the support of structural testing and launch operations.
+
+What We Offer:
+For this role, Sidereus Space Dynamics offers a starting salary range between €30,000 and €55,000, reflecting the candidate’s experience and qualifications. Our comprehensive benefits package includes:  
+	•	Monthly recharged company meal card.
+	•	Possibility of accessing stock options plan. 
+	•	 Financial support for relocation expenses.
+
+How To Apply:
+Please send your application directly here in the “Careers” section of the website.
+If you have issues applying, please send your application to info@sidereu.space with the subject line “Structural Engineer (Structures) – [Your Name]” at info@sidereus.space
+Sidereus Space Dynamics is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.   
+
+Assembly and Integration Technician (AIT)
+
+Sidereus Space Dynamics is at the forefront of revolutionizing space access through its pioneering reusable single-stage launch vehicles, tailored for ultra-responsive orbital access.   
+The Assembly Technician will be responsible for the assembly and tuning of mechanical components. The ideal candidate will have solid mechanical assembly experience, excellent problem-solving skills and strong attention to detail. The role also requires a good understanding of technical drawings and production specifications. 
+
+Qualifications:
+	•	High school diploma or equivalent; technical training is preferred. 
+	•	Previous experience in the role of Assembly Technician or in similar positions. 
+	•	Ability to read and interpret technical drawings and diagrams. 
+	•	Excellent manual dexterity and accuracy in the use of assembly tools and equipment. 
+	•	Knowledge of quality control practices. 
+	•	 Ability to work independently and in a team. 
+	•	Good problem-solving skills and ability to work under pressure. 
+	•	Knowledge of the English language (preferable). 
+
+Key Responsibilities:
+	•	Assemble components following instructions and technical drawings. 
+	•	Use assembly tools and machines in a safe and efficient manner. 
+	•	Perform testing and quality control to ensure products meet company standards. 
+	•	Resolve any technical problems during the assembly and testing process. 
+	•	Maintain and calibrate tools and work equipment. 
+	•	Collaborate with other team members and communicate effectively to ensure production targets are met. 
+	•	Follow safety procedures. 
+	•	Document processes and maintain accurate records of activities. 
+
+Preferred Skills:
+	•	Ability to lift weights up to 15 kg. 
+	•	Ability to stand for long periods of time. 
+
+What We Offer:
+For this role, we offer a starting salary range between €25,000 and €45,000, commensurate with your qualifications and experience. Our benefits package includes:  
+	•	Meal card recharged monthly for added convenience.   
+	•	Possibility of accessing company’s stock option plan. 
+	•	Financial support for relocation expenses.  
+
+How To Apply:
+Please send your application directly here in the “Careers” section of the website. If you experience issues when applying, send an email with the subject line “Assembly and Integration Technician (Testing) – [Your Name]” at info@sidereus.space
+Sidereus Space Dynamics is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.  
+
+Propulsion Test Engineer, Electronics (AIT)
+
+Sidereus Space Dynamics is at the forefront of revolutionizing space access through its pioneering reusable single-stage launch vehicles, tailored for ultra-responsive orbital access.  
+We are looking for a Propulsion Electronics Test Engineer to support the development of the electronic test bench as well as upgrading and maintaining the test sites. You will design and commission new test benches, code and operate the DAQ system, do all the cablings and connectors, take part in engine testing campaigns and generally have a multi-faceted role mixing hands-on and theoretical work.   
+
+Job Responsibilities:
+	•	Write the code software needed for the DAQ. 
+	•	Operate the DAQ dashboard on the field during the tests. 
+	•	Choose sensors, actuators and valves for the specific test. 
+	•	Do all the cablings and connectors. 
+	•	Code the tests’ sequences. 
+
+Basic Qualifications:
+	•	Master’s degree in Electronics Engineering, Aerospace Engineering, or a related field.  
+	•	Minimum of 1-2 years of experience in electronics testing.  
+	•	Basic understanding of fluid dynamics, thermodynamics, and propulsion systems.  
+	•	Advanced skills in LabView. 
+	•	Advanced skills in programming languages like Matlab, Python, C, C++ or related.  
+	•	Strong problem-solving skills and attention to details.  
+	•	Excellent communication and teamwork abilities.  
+	•	Ability to work in a fast-paced, collaborative environment.   
+	•	Advanced proficiency in technical English, both written and spoken.  
+
+Preferred Skills:
+	•	Basic experience with both pressure-fed and pump-fed propulsion systems.  
+	•	Prior experience with advanced pipeline design, valves and sensors.  
+	•	Experience with reading and creating P&IDs.   
+	•	Experience with supporting propulsion test campaigns such as hot and cold flow testing.  
+	•	Experience working in a safety-critical environment.   
+	•	Experience in data analysis acquisition and post process.  
+	•	Experience in writing technical reports.  
+
+What We Offer:
+For this role, we offer a salary range between €30,000 and €55,000, commensurate with your qualifications and experience. Our benefits package includes:  
+	•	Meal card recharged monthly for added convenience. 
+	•	Possibility of accessing company’s stock option plan.
+	•	Financial support for relocation expenses. 
+
+How To Apply:
+Please send your application directly here in the “Careers” section of the website. If you experience issues when applying, send an email with the subject line “Propulsion Test Engineer, Electronics (Testing) – [Your Name]” at info@sidereus.space
+
+Engineering Intern
+
+At Sidereus Space Dynamics, we’re shaping the future of space travel with EOS, our Personal Space Vehicle. The first fully operational single-stage-to-orbit launch vehicle, EOS is ushering in a new era of space exploration. Our cutting-edge propulsion system and innovative vehicle design underline our commitment to pushing the frontiers of space exploration.
+We’re seeking motivated and passionate interns to join our team and contribute to bringing EOS to fruition. As an equal opportunity employer committed to diversity and inclusion, we welcome candidates from all backgrounds to apply. If you’re excited about the future of space travel and eager to gain hands-on experience in the field, we’d love to hear from you. Join us and be a part of a transformative journey at Sidereus Space Dynamics.
+
+Engineering Intern
+The Engineering Internship at Sidereus Space Dynamics is a unique opportunity for a motivated and committed individual passionate about space exploration. As an intern, you’ll work alongside our talented team of engineers and professionals, gaining valuable experience and insight into the world of space vehicle design and manufacturing.
+
+Job Responsibilities:
+	•	Assisting the engineering team in the design, testing, and manufacturing of EOS components.
+	•	Participating in research and development activities.
+	•	Conducting data analysis and documenting results.
+	•	Contributing to team discussions and problem-solving efforts.
+	•	Supporting day-to-day operational tasks as needed
+
+Basic Qualifications:
+	•	Currently enrolled in a Bachelor’s or Master’s degree program in an engineering discipline.
+	•	Strong academic performance and a keen interest in space exploration.
+	•	Basic understanding of engineering principles and practices.
+	•	Good problem-solving skills and ability to learn quickly.
+	•	Proficient with engineering software tools
+
+Preferred Skills & Experiences:
+	•	Previous internship or project experience in a related field.
+	•	Knowledge of software languages such as Python and C++.
+	•	Excellent communication and teamwork skills.
+	•	Ability to work independently and manage multiple tasks simultaneously
+
+Additional Requirements:
+	•	Willingness to work extended hours and weekends as necessary.
+	•	Willingness to be flexible in job responsibilities and quickly learn new tasks.
+At Sidereus Space Dynamics, we are committed to fostering a diverse and inclusive work environment. We are proud to be an equal-opportunity employer. As an Engineering Intern, your ideas and efforts will help shape the future of space travel. 
+
+Aerodynamics Engineer – Simulation/Analysis  (Structures)
+
+
+Sidereus Space Dynamics is at the forefront of revolutionizing space access through its pioneering reusable single-stage launch vehicles, tailored for ultra-responsive orbital access. 
+We are looking for a talented and experienced Aerodynamics Engineer to join our team and contribute to the development and analysis of aerodynamics systems. 
+
+Aerodynamics Engineer – Simulation/Analysis  (Structures)
+We are seeking an Aerodynamics Engineer with a strong background in simulations and analysis, specifically related to aerodynamic simulations, sloshing phenomena, and structural interactions. The ideal candidate will have experience using CFD tools such as Ansys Fluent and OpenFOAM, and expertise in fluid-structure interaction analysis, as well as MATLAB.
+
+Job Responsibilities:
+	•	Conduct detailed aerodynamic analysis on the flight conditions of the vehicle.  
+	•	Perform CFD simulations to assess and optimize aerodynamic performance.Utilize Ansys Fluent and OpenFOAM for advanced CFD analysis.  
+	•	Analyze sloshing phenomena in tanks and their interactions with the vehicle structure. 
+	•	Carry out fluid-structure interaction and heat transfer analysis to ensure structural integrity under aerodynamic loads. 
+	•	Interpret and analyze simulation results, providing actionable insights for design improvements.  
+	•	Support the development and validation of aerodynamic and structural models. 
+
+Basic Qualifications:
+	•	Bachelor’s or Master’s degree in Aerospace Engineering, Mechanical Engineering, or a related field.  
+	•	Minimum of 1-2 years of experience in aerodynamic analysis and CFD simulations. 
+	•	Proficiency in Ansys Fluent and OpenFOAM for CFD analysis.  
+	•	Strong analytical and problem-solving skills with experience in 1-2D fluidic models.  
+	•	Familiarity with MATLAB for data analysis and model development.  
+	•	Strong problem-solving skills and attention to detail.  
+	•	Excellent communication and teamwork abilities.  
+	•	Ability to work in a fast-paced, collaborative environment.  
+	•	Advanced proficiency in technical English, both written and spoken.
+
+Preferred Qualifications:
+	•	Experience with additional CFD tools and software.  
+	•	Knowledge of aerodynamic testing and validation procedures.  
+	•	Familiarity with other programming languages and simulation tools.  
+
+Additional Requirements:
+	•	Willingness to travel extensively to support launch activities and hardware testing.
+	•	Flexibility to work extended hours as necessary to meet mission objectives.
+	•	Adaptability to take on varying subsystem design responsibilities, demonstrating a quick learning curve to meet changing requirements
+
+What We Offer:
+For this role, we offer a starting salary range between €30,000 and €55,000, commensurate with your qualifications and experience. Our benefits package includes:  
+	•	Meal card recharged monthly for added convenience.  
+	•	Possibility of accessing company’s stock option plan.
+	•	Financial support for relocation expenses.  
+
+How to Apply:
+Please send your application directly applying to on sidereus.space/careers. If you experience issues when applying, send an email with the subject line “Aerodynamics Engineer – Simulation/Analysis (Structures) – [Your Name]”.
+Sidereus Space Dynamics is an equal-opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.  
+
+
